@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pixel handset, drawn on the same 16x16 grid as the in-app icons. -->
+    <path
+        android:fillColor="#1e2a1a"
+        android:pathData="M45,28 h18 v9 h-18 z M39,37 h30 v9 h-30 z M39,46 h12 v9 h-12 z M57,46 h12 v9 h-12 z M33,55 h12 v9 h-12 z M63,55 h12 v9 h-12 z M33,64 h9 v9 h-9 z M66,64 h9 v9 h-9 z M39,73 h9 v9 h-9 z M60,73 h9 v9 h-9 z M45,82 h18 v9 h-18 z" />
+</vector>

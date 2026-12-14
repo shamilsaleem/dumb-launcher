@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Keep the Gradle wrapper JAR
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android local configuration
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.idsig
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.fleet/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Signing material
+*.jks
+*.keystore
+
+# Archives and downloaded toolchains
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
